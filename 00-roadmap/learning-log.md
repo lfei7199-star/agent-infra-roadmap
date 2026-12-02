@@ -8,7 +8,7 @@
 
 | 日期 | 主题 | 记录 | Commit |
 |------|------|------|--------|
-| 2026-12-03 | Python + Git + Linux 最小工程环境 | [day-01](../11-retrospective/daily/2026-12-03.md) | 待提交 |
+| 2026-12-03 | Python + Git + Linux 最小工程环境 | [day-01](../11-retrospective/daily/2026-12-03.md) | `03c0686` |
 
 ---
 
