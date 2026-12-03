@@ -102,6 +102,8 @@ Evaluation
 
 分层约定：**01～08 是知识与技术能力，09 是面试知识，10 是真正工程资产，11 是复盘。** 以后不会乱。
 
+> 📖 **术语底座**：[`00-roadmap/glossary.md`](00-roadmap/glossary.md) —— Day 1 全部概念与指令的字典。遇到不懂的词先查这里。
+
 ---
 
 ## 🧠 Interview Bank
